@@ -199,9 +199,9 @@ You’ll get an SMS when it’s verified.”
 
 | Member | Role | GitHub |
 |--------|------|--------|
-| 🧑‍💻 **Poorns Chandu** | Full Stack & AI Integration | [@theshubhamgundu](https://github.com/Loop408) |
-| 🧠 **Janjirala Srinandhan** | Backend & RAG Systems | [@golipranaykumar](https://github.com/jsrinandhan) |
-| 🎨 **Sai Chandrika** | UI/UX & Voice Experience | [@Rahulguguloth](https://github.com/saichandrika22) |
+| 🧑‍💻 **Poorns Chandu** | Full Stack & AI Integration | [@PoornaChandu](https://github.com/Loop408) |
+| 🧠 **Janjirala Srinandhan** | Backend & RAG Systems | [@Srinandhan](https://github.com/jsrinandhan) |
+| 🎨 **Sai Chandrika** | UI/UX & Voice Experience | [@Chandrika](https://github.com/saichandrika22) |
 
 ---
 
@@ -209,7 +209,7 @@ You’ll get an SMS when it’s verified.”
 
 ```bash
 # Clone the repo
-git clone https://github.com/theshubhamgundu/janai.git
+git clone https://github.com/Loop408/janai.git
 
 # Navigate to backend
 cd janai/backend
