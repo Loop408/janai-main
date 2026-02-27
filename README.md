@@ -199,10 +199,9 @@ You’ll get an SMS when it’s verified.”
 
 | Member | Role | GitHub |
 |--------|------|--------|
-| 🧑‍💻 **Shubham Gundu** | Full Stack & AI Integration | [@theshubhamgundu](https://github.com/theshubhamgundu) |
-| 🧠 **Pranay Kumar Goli** | Backend & RAG Systems | [@golipranaykumar](https://github.com/golipranaykumar) |
-| 🎨 **Rahul Guguloth** | UI/UX & Voice Experience | [@Rahulguguloth](https://github.com/Rahulguguloth) |
-| ☁️ **Yash Yashwanth** | Cloud, DevOps & Security | [@yash-yashwanth](https://github.com/yash-yashwanth) |
+| 🧑‍💻 **Poorns Chandu** | Full Stack & AI Integration | [@theshubhamgundu](https://github.com/Loop408) |
+| 🧠 **Janjirala Srinandhan** | Backend & RAG Systems | [@golipranaykumar](https://github.com/jsrinandhan) |
+| 🎨 **Sai Chandrika** | UI/UX & Voice Experience | [@Rahulguguloth](https://github.com/saichandrika22) |
 
 ---
 
